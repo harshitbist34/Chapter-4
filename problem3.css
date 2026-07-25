@@ -1,0 +1,35 @@
+body{
+    background-color: aqua;
+}
+#cpu {
+    height : 350px;
+    width :  80px;
+    border :8px solid;
+    border-color: rgb(227, 233, 236);
+    background-color: black;
+    margin-left: 50%;
+    margin-top : 30%;
+    margin-bottom: 20%;
+
+}
+#circle1{
+    height : 40px;
+    width : 40px;
+    background-color: rgb(218, 222, 231);
+    border-radius: 50%;
+    margin :25px auto
+}
+#circle2{
+    height : 40px;
+    width : 40px;
+    background-color: rgb(218, 222, 231);
+    border-radius: 50%;
+    margin : 25px auto
+}
+#circle3{
+    height : 40px;
+    width : 40px;
+    background-color: rgb(218, 222, 231);
+    border-radius: 50%;
+    margin : 20px auto
+}

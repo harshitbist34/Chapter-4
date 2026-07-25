@@ -1,0 +1,40 @@
+body{
+    background-color: lightblue;
+}
+
+#cpu{
+    height: 400px;
+    width: 220px;
+    background-color: black;
+    border: 5px solid gray;
+    margin: 50px auto;
+}
+
+#power{
+    height: 40px;
+    width: 40px;
+    background-color: red;
+    border-radius: 50%;
+    margin: 20px auto;
+}
+
+#dvd{
+    height: 10px;
+    width: 150px;
+    background-color: silver;
+    margin: 30px auto;
+}
+
+#usb1{
+    height: 12px;
+    width: 60px;
+    background-color: silver;
+    margin: 25px auto 10px;
+}
+
+#usb2{
+    height: 12px;
+    width: 60px;
+    background-color: silver;
+    margin: 10px auto;
+}
