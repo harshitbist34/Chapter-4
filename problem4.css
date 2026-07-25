@@ -1,0 +1,17 @@
+#navbar{
+    height : 60px;
+    background-color:black;
+    color: beige;
+}
+
+a{
+    margin-right: 170px;
+    color: aliceblue;
+}
+button{
+    background-color: #f08804;
+}
+#logo{
+    height : 25px;
+    color: #f08804;
+}
