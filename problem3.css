@@ -2,7 +2,7 @@ body{
     background-color: aqua;
 }
 #cpu {
-    height : 350px;
+    height : 250px;
     width :  80px;
     border :8px solid;
     border-color: rgb(227, 233, 236);
